@@ -59,7 +59,8 @@
 На основе этих записей система считает средний балл студента, группы
 и предмета, а также формирует сводные отчёты.
 
-## Автор
-
-- GitHub: [@username](https://github.com/miiilaaanaaa)
-- Email: [miiilaaanaaa@mail.ru](mailto:miiilaaanaaa@mail.ru)
+## Java-проект
+**Автор:** Милана
+**Описание:** Лабораторная работа по Git и Java.
+### Структура
+src/
