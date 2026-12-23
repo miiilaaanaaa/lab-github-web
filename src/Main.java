@@ -46,8 +46,16 @@ public class Main {
     private static void addStudent() {
         System.out.print("Группа: ");
         String group = scanner.nextLine().trim();
+        if (group.isEmpty()) {
+            System.out.println("Название группы не может быть пустым.");
+            return;
+        }
         System.out.print("Студент: ");
         String student = scanner.nextLine().trim();
+        if (student.isEmpty()) {
+            System.out.println("Имя студента не может быть пустым.");
+            return;
+        }
 
         groups.computeIfAbsent(group, k -> new HashSet<>());
         boolean added = groups.get(group).add(student);
