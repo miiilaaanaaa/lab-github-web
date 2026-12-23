@@ -71,10 +71,6 @@ public class Main {
         String from = scanner.nextLine().trim();
         System.out.print("В группу: ");
         String to = scanner.nextLine().trim();
-        if (to.equals(from)) {
-            System.out.println("Студент уже в группе " + to);
-            return;
-        }
 
         Set<String> fromSet = groups.get(from);
         if (fromSet == null || !fromSet.remove(student)) {
@@ -122,6 +118,8 @@ public class Main {
             System.out.println("Групп пока нет.");
             return;
         }
-        groups.forEach((g, s) -> System.out.println(g + ": " + s.size() + " студ."));
+        for (Map.Entry<String, Set<String>> e : groups.entrySet()) {
+            System.out.println(e.getKey() + ": " + e.getValue().size() + " студ.");
+        }
     }
 }
